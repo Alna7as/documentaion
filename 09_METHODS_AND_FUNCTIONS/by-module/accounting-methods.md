@@ -1,0 +1,3 @@
+# Accounting Methods
+Primary: `includes/accounting_journal.php`, `pages/accounting-*.php`.
+Named functions: accounting_round_money, accounting_get_account_id, accounting_create_journal, accounting_pick_sales_invoice_accounts, accounting_pick_purchase_invoice_accounts, accounting_post_sales_invoice, accounting_post_purchase_invoice, accounting_post_customer_payment_log, accounting_post_supplier_payment_log, accounting_post_sales_return, accounting_post_purchase_return, accounting_ensure_payroll_accounts, accounting_post_payroll_voucher, accounting_reverse_payroll_voucher.
